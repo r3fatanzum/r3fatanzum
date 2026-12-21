@@ -1,6 +1,6 @@
 # Hi, I'm Refat Anzum 👋
 
-I'm a Computer Science & Engineering (CSE) undergraduate at **Bangladesh Army University of Science and Technology (BAUST), Khulna**. I enjoy building full-stack web apps, automation scripts, and exploring low-level programming, Android development and Discord bots.
+I'm a Computer Science & Engineering (CSE) undergraduate at **Bangladesh Army University of Science and Technology (BAUST), Khulna**. I enjoy building full-stack web apps, automation scripts, and exploring low-level programming and Android development.
 
 ---
 
@@ -12,7 +12,7 @@ I'm a Computer Science & Engineering (CSE) undergraduate at **Bangladesh Army Un
 ---
 
 ### 🚀 Featured Projects
-- **[TwoStrangers of BAUST]((https://baustk-strangers.onrender.com/))** — Real-time anonymous 1-on-1 campus chat app built with Node.js, Express, and Socket.IO featuring department-based matching, content filtering, and session privacy.
+- **[TwoStrangers of BAUST](github.com/tafer0o/baustk_strangers)** — Real-time anonymous 1-on-1 campus chat app built with Node.js, Express, and Socket.IO featuring department-based matching, content filtering, and session privacy.
 - **Minecraft Automation Bot (`mc_bot.py`)** — Python GUI (Tkinter) bridged with Node.js `mineflayer` for automated server movement and chat control.
 - **HTML5 Flappy Bird Clone** — Browser-based arcade game with custom gravity and movement tuning.
 
