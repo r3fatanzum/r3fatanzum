@@ -13,7 +13,7 @@ I'm a Computer Science & Engineering (CSE) undergraduate at **Bangladesh Army Un
 
 ### 🚀 Featured Projects
 - My live demo [TwoStrangers of BAUST](https://baustk-strangers.onrender.com/) — Real-time anonymous 1-on-1 campus chat app built with Node.js, Express, and Socket.IO featuring department-based matching, content filtering, and session privacy.
-- **Discord User Bot (`(https://github.com/tafer0o/Discord_AI_bot)`)**
+- **[Discord User Bot](https://github.com/tafer0o/Discord_AI_bot)** -It uses Python with discord.py-self to connect to Discord, aiohttp to call the Gemini API for text and image responses, sympy to solve math locally, pillow to process uploaded images, and python-dotenv to load your API keys securely.
 - **HTML5 Flappy Bird Clone** — Browser-based arcade game with custom gravity and movement tuning.
 
 ---
